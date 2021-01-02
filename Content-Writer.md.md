@@ -1,4 +1,4 @@
-~~DRAFT NOT YET FILLED OUT~~
+**_DRAFT NOT YET FILLED OUT_**
 
 1. Review existing copy on the [INSERT PROJECT NAME HERE](https://INSERT-URL-HERE).
 
