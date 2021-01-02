@@ -1,3 +1,5 @@
+~~DRAFT NOT YET FILLED OUT~~
+
 1. Review existing copy on the [INSERT PROJECT NAME HERE](https://INSERT-URL-HERE).
 
 1. Review the [Figma](INSERT-FIGMA-LINK-HERE) for pages that are not yet published.
