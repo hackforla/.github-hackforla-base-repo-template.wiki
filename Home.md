@@ -11,17 +11,19 @@
 [ADD SHORT DESCRIPTION]
 
 ### Why do it? 
-
+[ADD SHORT WHY]
  
 ### Hasn't it been done already?
+[ADD SHORT ...]
   
 
 ### So how is this different?
-
+[ADD SHORT ...]
 
 ## Guiding Objectives
 
 ### What are our guiding objectives?
+[ADD SHORT ...]
 
 
 ## Project One Sheet
