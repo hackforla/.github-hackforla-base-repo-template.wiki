@@ -2,4 +2,4 @@
 
 1. Review the [Project Board](https://github.com/hackforla/[INSERT-REPO-HERE]/projects/1).
 
-1. Chat with a Civic Tech Index PM to discuss your interest and background.
+1. Chat with a [INSERT PROJECT NAME HERE] PM to discuss your interest and background.
