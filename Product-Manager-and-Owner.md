@@ -1,3 +1,5 @@
+**_DRAFT NOT YET FILLED OUT_**
+
 Each of the resources below can be considered a work-in-progress. These resources will evolve and adapt as the team and team needs change. Feel free to open an issue with a link to whichever resource needs improvement and a description of the suggested change. 
 
 1. Learn how we setup our [GitHub Kanban boards](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit?usp=sharing) and please comment if there is anything in the document that is unclear.
