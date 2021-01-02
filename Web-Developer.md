@@ -1,3 +1,5 @@
+**_DRAFT NOT YET FILLED OUT_**
+
 ## Starting Checklist
 
 1. Read the development [Readme](https://github.com/hackforla/[INSERT-REPO-NAME]/blob/main/README.md) and set up your development environment.
