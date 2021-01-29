@@ -7,6 +7,6 @@
 [The Team](The-Team)
 
 ## Information
-[Resources](Resources.md)
+[Resources](Resources)
 
 [Glossary](Glossary)
