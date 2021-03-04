@@ -9,4 +9,7 @@
 ## Information
 [Resources](Resources)
 
+## Our Process
+[Our Process](Our-Process)
+
 [Glossary](Glossary)
