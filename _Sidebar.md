@@ -6,7 +6,7 @@
 <details>
 <summary>Want to ruin the surprise?</summary>
 <br>
-<a href="https://github.com/hackforla/website/wiki/Template-of-a-communities.md-file-(for-Communities-of-Practice-page)">link></a>
+<li><a href="https://github.com/hackforla/website/wiki/Template-of-a-communities.md-file-(for-Communities-of-Practice-page)">link</a>
 Well, you asked for it!
 </details>
 
